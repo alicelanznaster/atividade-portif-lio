@@ -90,6 +90,13 @@ section.posts > ul > li p{
   padding: 0 0 1vw ;
 }
 
+.post ul li a {
+  
+    gap: 8px;
+    font-size: 16px;
+    color: #1a1a1a;
+}
+
 /* <===footer===> */
 
 footer p{
